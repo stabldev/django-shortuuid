@@ -31,7 +31,7 @@ bug-tracker = "https://github.com/stabldev/django-shortuuid/issues"
 documentation = "https://github.com/stabldev/django-shortuuid#readme"
 
 [build-system]
-requires = ["uv_build>=0.8.20,<0.9.0"]
+requires = ["uv_build>=0.8.20,<0.11.0"]
 build-backend = "uv_build"
 
 [tool.pyright]
